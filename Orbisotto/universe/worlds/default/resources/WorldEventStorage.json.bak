@@ -58,6 +58,17 @@
           }
         },
         {
+          "Key": "BreachLocation",
+          "Context": {
+            "Type": "LocationContext",
+            "Location": {
+              "X": -1008,
+              "Y": 122,
+              "Z": 442
+            }
+          }
+        },
+        {
           "Key": "BreachSpark",
           "Context": {
             "Type": "LocationContext",
@@ -70,17 +81,6 @@
               "Pitch": 0.0,
               "Yaw": 1.5707963705062866,
               "Roll": 0.0
-            }
-          }
-        },
-        {
-          "Key": "BreachLocation",
-          "Context": {
-            "Type": "LocationContext",
-            "Location": {
-              "X": -1008,
-              "Y": 122,
-              "Z": 442
             }
           }
         },
